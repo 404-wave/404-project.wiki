@@ -9,7 +9,7 @@ Things to do before handin:
     - [ ] remove duplicates posts (austin)
 - [ ] accessible users with post privacy (allison)
     - [ ] test with both servers
-- [ ] comments - posting 
+- [ ] comments - posting (NEED SOMEONE)
    - [ ] test with both servers
 - [ ] friends (friending, notifications, etc) (Kerry)
    - [ ] test with both servers
