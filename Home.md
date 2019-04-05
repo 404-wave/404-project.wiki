@@ -16,9 +16,9 @@ Things to do before handin:
 - [ ] friends and FOAF and posts sharing (Kerry?)
    - [ ] test with both servers
 - [X] images (pierre)
-   - [ ] test with both servers
+   - [X] test with both servers
 - [X] markdown (allison)
-   - [ ] test with both servers
+   - [X] test with both servers
 - [ ] create better ui (clean up) (allison and Austin - will be after all other things)
    - [ ] posts
    - [ ] edit posts
