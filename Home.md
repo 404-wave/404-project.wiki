@@ -4,6 +4,7 @@ Things to do before handin:
 ## Checklist
 - [ ] fix up the get public posts api (zach)
 - [ ] ensure api matches json provided (zach)
+- [ ] create get node request (so we can get the node for sending request)(zach)
 - [X] posts are pulling from both servers 
     - [ ] remove duplicates posts (austin)
 - [ ] accessible users with post privacy (allison)
