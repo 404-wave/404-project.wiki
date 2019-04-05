@@ -4,18 +4,18 @@ Things to do before handin:
 ## Checklist
 - [ ] fix up the get public posts api (zach)
 - [ ] ensure api matches json provided (zach)
-- [ ] posts are pulling from both servers
+- [X] posts are pulling from both servers 
     - [ ] remove duplicates posts
-- [ ] accessible users with post privacy
+- [ ] accessible users with post privacy (allison)
     - [ ] test with both servers
-- [ ] comments - posting
+- [ ] comments - posting 
    - [ ] test with both servers
-- [ ] friends (friending, notifications, etc)
+- [ ] friends (friending, notifications, etc) (Kerry)
    - [ ] test with both servers
-- [ ] friends and posts sharing
+- [ ] friends and posts sharing (Kerry?)
    - [ ] test with both servers
-- [ ] images
+- [X] images (pierre)
    - [ ] test with both servers
-- [ ] markdown
+- [X] markdown (allison)
    - [ ] test with both servers
-- [ ] create better ui (clean up)
+- [ ] create better ui (clean up) (allison - will be after all other things)
