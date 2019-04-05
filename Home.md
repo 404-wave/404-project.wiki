@@ -13,7 +13,7 @@ Things to do before handin:
    - [ ] test with both servers
 - [ ] friends (friending, notifications, etc) (Kerry)
    - [ ] test with both servers
-- [ ] friends and posts sharing (Kerry?)
+- [ ] friends and FOAF and posts sharing (Kerry?)
    - [ ] test with both servers
 - [X] images (pierre)
    - [ ] test with both servers
