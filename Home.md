@@ -5,7 +5,7 @@ Things to do before handin:
 - [ ] fix up the get public posts api (zach)
 - [ ] ensure api matches json provided (zach)
 - [X] posts are pulling from both servers 
-    - [ ] remove duplicates posts
+    - [ ] remove duplicates posts (austin)
 - [ ] accessible users with post privacy (allison)
     - [ ] test with both servers
 - [ ] comments - posting 
@@ -19,3 +19,8 @@ Things to do before handin:
 - [X] markdown (allison)
    - [ ] test with both servers
 - [ ] create better ui (clean up) (allison - will be after all other things)
+   - [ ] posts
+   - [ ] edit posts
+   - [ ] edit profile
+   - [ ] maybe put post stream on profile
+
