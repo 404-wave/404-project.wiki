@@ -9,9 +9,9 @@ Things to do before handin:
     - [ ] remove duplicates posts (austin)
 - [ ] accessible users with post privacy (allison)
     - [ ] test with both servers
-- [ ] comments - posting (NEED SOMEONE)
+- [X] comments - posting (NEED SOMEONE)
    - [X] test with jackson   
-   - [ ] test with  dispersal -  posting comments does not work with dispersal
+   - [X] test with  dispersal - it works (ALLISON)
 - [ ] friends (friending, notifications, etc) (Kerry)
    - [ ] test with both servers
 - [ ] friends and FOAF and posts sharing (Kerry?)
