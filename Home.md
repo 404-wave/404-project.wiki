@@ -10,7 +10,8 @@ Things to do before handin:
 - [ ] accessible users with post privacy (allison)
     - [ ] test with both servers
 - [ ] comments - posting (NEED SOMEONE)
-   - [ ] test with both servers
+   - [X] test with jackson   
+   - [X] posting comments does not work with dispersal
 - [ ] friends (friending, notifications, etc) (Kerry)
    - [ ] test with both servers
 - [ ] friends and FOAF and posts sharing (Kerry?)
