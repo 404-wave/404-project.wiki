@@ -11,7 +11,7 @@ Things to do before handin:
     - [ ] test with both servers
 - [ ] comments - posting (NEED SOMEONE)
    - [X] test with jackson   
-   - [X] posting comments does not work with dispersal
+   - [ ] test with  dispersal -  posting comments does not work with dispersal
 - [ ] friends (friending, notifications, etc) (Kerry)
    - [ ] test with both servers
 - [ ] friends and FOAF and posts sharing (Kerry?)
