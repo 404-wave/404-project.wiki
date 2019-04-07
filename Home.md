@@ -25,4 +25,7 @@ Things to do before handin:
    - [ ] edit posts
    - [ ] edit profile
    - [ ] maybe put post stream on profile
+- [ ] Ensure master works
+- [ ] Ensure test works
+- [ ] Document everything (Allison)
 
