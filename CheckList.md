@@ -6,7 +6,7 @@ Things to do before handin:
 - [ ] ensure api matches json provided (zach)
 - [X] create get node request (so we can get the node for sending request)(kerry)
 - [X] posts are pulling from both servers 
-    - [ ] remove duplicates posts (austin)
+    - [X] remove duplicates posts (austin)
 - [X] accessible users with post privacy (allison)
     - [ ] test with both servers
 - [X] comments - posting (NEED SOMEONE)
@@ -25,7 +25,7 @@ Things to do before handin:
    - [ ] edit posts
    - [ ] edit profile
    - [ ] maybe put post stream on profile
-- [ ] Ensure master works
-- [ ] Ensure test works
+- [ ] Ensure master works (austin)
+- [ ] Ensure test works (austin)
 - [ ] Document everything (Allison)
 
