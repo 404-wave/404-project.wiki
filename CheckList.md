@@ -7,7 +7,7 @@ Things to do before handin:
 - [X] create get node request (so we can get the node for sending request)(kerry)
 - [X] posts are pulling from both servers 
     - [ ] remove duplicates posts (austin)
-- [ ] accessible users with post privacy (allison)
+- [X] accessible users with post privacy (allison)
     - [ ] test with both servers
 - [X] comments - posting (NEED SOMEONE)
    - [X] test with jackson   
