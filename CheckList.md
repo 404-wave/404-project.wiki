@@ -25,7 +25,7 @@ Things to do before handin:
    - [ ] edit posts
    - [ ] edit profile
    - [ ] maybe put post stream on profile
-- [ ] Ensure master works (austin)
+- [x] Ensure master works (austin)
 - [ ] Ensure test works (austin)
 - [ ] Document everything (Allison)
 
