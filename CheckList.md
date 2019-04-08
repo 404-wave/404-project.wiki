@@ -20,7 +20,7 @@ Things to do before handin:
    - [X] test with both servers
 - [X] markdown (allison)
    - [X] test with both servers
-- [ ] create better ui (clean up) (allison and Austin - will be after all other things)
+- [ ] create better ui (clean up) (allison - will be after all other things)
    - [ ] posts
    - [ ] edit posts
    - [ ] edit profile
