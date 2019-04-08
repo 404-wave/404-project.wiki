@@ -8,12 +8,16 @@
    * Connected with ##### (another version of our site)
 * Make a video demo of your blog (desktop-recorder is ok)
    * https://youtu.be/7JXo1xYwdx4
-[ ] Follow the guidelines in the example-article.json for the URLs and services
+* Follow the guidelines in the example-article.json for the URLs and services
+   * see https://github.com/404-wave/404-project/blob/master/README.md for our api
+*  example-article.json is adhered to.
+   * see https://github.com/404-wave/404-project/blob/master/README.md for our api
+*  Enforce some authentication
+   * We use HTTP Basic Auth
+
 [ ] friend querying via POSTs to http://service/friends/userid
 [ ] friend2friend querying via GETs to http://service/author/<userid>/friends/<userid>
 [ ] implement author profiles via http://service/author/userid
-[ ] Enforce some authentication
-Consider HTTP Basic Auth
 [ ] implement a restful API for http://service/posts/postid
 a PUT should insert/update a post
 a POST should insert the post
@@ -26,4 +30,3 @@ implement an alias http://service/posts/postid for Winter 2015 term projects.
 [ ] http://service/author/posts (posts that are visible to the currently authenticated user)
 [ ] http://service/author/{AUTHOR_ID}/posts (all posts made by {AUTHOR_ID} visible to the currently authenticated user)
 [ ] Images get the same protection that posts get as they are POSTS
-[ ] example-article.json is adhered to.
