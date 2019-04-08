@@ -80,27 +80,114 @@ _Example_
 1. Ensure you are using markdown
 1. Share post
 1. Notice the markdown is now reflected in the post that shares on the stream<br>
-_Example_
-   * Sign in as any user on cmput404-wave.herokuapp.com and go to https://cmput404-wave.herokuapp.com/posts/detail/24a8c185-6de8-4205-b66b-6fd6cb00fd19/
+_Example_ 
+  * Sign in as any user on cmput404-wave.herokuapp.com and go to https://cmput404-wave.herokuapp.com/posts/detail/24a8c185-6de8-4205-b66b-6fd6cb00fd19/ 
 <br><br>
 
 ####  As an author, I want a consistent identity per server
 _Example_
-    * TODOD
+   * TODOD
 <br><br>
 
 ####  As a server admin, I want to share or not share posts with users on other servers.
 _Example_
-    * Sign in as waveAdmin, and go to https://cmput404-wave.herokuapp.com/admin/users/nodesetting/1/change/
-    * You can opt to enable to disable post-Sharing
+   * Sign in as waveAdmin, and go to https://cmput404-wave.herokuapp.com/admin/users/nodesetting/1/change/ 
+   * You can opt to enable to disable post-Sharing 
 <br><br>
 ####  As a server admin, I want to share or not share images with users on other servers.
-_Example_
-    * Sign in as waveAdmin, and go to https://cmput404-wave.herokuapp.com/admin/users/nodesetting/1/change/
-    * You can opt to enable to disable image-sharing
+_Example_ 
+   * Sign in as waveAdmin, and go to https://cmput404-wave.herokuapp.com/admin/users/nodesetting/1/change/ 
+   * You can opt to enable to disable image-sharing 
 <br><br>
 ####  As a server admin, I want to host multiple authors on my server
-_Example_
-    * Sign in as waveAdmin, and go to https://cmput404-wave.herokuapp.com/admin/users/user/
-    * A list of all authors on our webservice will show
+_Example_ 
+   * Sign in as waveAdmin, and go to https://cmput404-wave.herokuapp.com/admin/users/user/ 
+   * A list of all authors on our webservice will show 
+<br><br>
+####  As an author, I want to pull in my github activity to my “stream”
+1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
+1. Select the "Github" tab next to "Stream"
+1. Notice the github activity coming from sewingpillows https://github.com/sewingpillows
+<br><br>
+####  As an author, I want to post posts to my “stream”
+1. See the first user story
+<br><br>
+####  As an author, I want to post posts to my “stream”
+1. See the first user story
+<br><br>
+####  As an author, I want to delete my own posts
+1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
+1. Search for the post in your stream called "Delete MEEEEEEE" or any other post you may have created
+1. Hover over the pencil image on the lower right side and select "Delete"
+<br><br>
+####  As an author, I want to befriend remote authors
+1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
+1. Search for a post from waveAwesome from https://dispersal-app.herokuapp.com/
+1. Click the username and get redirected to the profile page for that user
+1. Select "Follow" and a friend request will be sent to that server
+<br><br>
+####  As an author, I want to feel safe about sharing images and posts with my friends – images should not publicly accessible without authentication.
+1. TODO
+<br><br>
+####  As an author, I want un-befriend local and remote authors
+1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
+1. From the top navigation banner, select "Friends"
+1. On the "Friends" page, click the "Friends" icon. 
+1. Click "####"
+1. Once on their profile page, unfollow them
+<br><br>
+####  As an author, I want to be able to use my web-browser to manage my profile
+1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
+1. From the top navigation banner, click the "person" icon
+1. Select "My Profile" from the dropdown 
+1. On the profile page, select the "Edit" button
+1. Update and save any information
+<br><br>
+####  As an author, I want to be able to use my web-browser to manage/author my posts
+1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
+1. Select any post you have created from your stream
+1. Hover over the pencil image on the lower right side and select "Edit"
+1. On the edit profile page, you can edit any details you see
+1. Share
+1. The post detail will show, or go back to "Home" by selecting Home in the top navigation bar
+<br><br>
+####  As a server admin, I want to be able add, modify, and remove authors.
+1. Ensure you are signed in as waveAdmin and go to https://cmput404-wave.herokuapp.com/admin/users/user/
+1. You can add/modify/remove any author through the django ui (But please don't as some users are from other servers)
+<br><br>
+####  As a server admin, I want to be able allow users to sign up but require my OK to finally be on my server
+1. Make an account via https://cmput404-wave.herokuapp.com/register/
+1. On another browser, ensure you are signed in as waveAdmin and go to https://cmput404-wave.herokuapp.com/admin/users/user/
+1. Go to the user you just created, and notice the option called "Active". Any newly registered user will not be active unless we as admin select this option
+<br><br>
+####  As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
+1. TODO
+<br><br>
+####  As a server admin, I want a restful interface for most operations
+1. TODO
+<br><br>
+####  As an author, other authors cannot modify my data
+1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
+1. On the stream, notice you can only see the 'pencil' icon for your posts. 
+1. Go to the user you just created, and notice the option called "Active". Any newly registered user will not be active unless we as admin select this option
+_Example_ 
+   * Sign in as waveAdmin, and try to go to a post edit page from another user https://cmput404-wave.herokuapp.com/posts/a27b37c4-bae9-4b15-9b01-e1c2f1def47e/edit
+   * You will be redirected to the detail page for that post
+<br><br>
+####  As an author, other authors cannot modify my data
+1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
+1. On the stream, notice you can only see the 'pencil' icon for your posts. 
+1. Go to the user you just created, and notice the option called "Active". Any newly registered user will not be active unless we as admin select this option
+_Example_ 
+   * Sign in as waveAdmin, and try to go to a post edit page from another user https://cmput404-wave.herokuapp.com/posts/a27b37c4-bae9-4b15-9b01-e1c2f1def47e/edit
+   * You will be redirected to the detail page for that post
+<br><br>
+####  As an author, I want to comment on posts that I can access
+ASSUMPTIONS - As we understood that posts should only really be shared among authenticated nodes, we require basic auth for posting comments. This means we can only post comments to authenticated servers. 
+1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
+####  As an author, my server will know about my friends 
+1. Ensure you are signed in as admin and go to https://cmput404-wave.herokuapp.com/admin/friends/follow/
+1. We click "Follows". Any friendship will have a reciprocal row in this table
+_Example_ 
+   * TODO _ provide restful curl get
 <br><br>
