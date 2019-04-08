@@ -185,9 +185,42 @@ _Example_
 ####  As an author, I want to comment on posts that I can access
 ASSUMPTIONS - As we understood that posts should only really be shared among authenticated nodes, we require basic auth for posting comments. This means we can only post comments to authenticated servers. 
 1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
+<br><br>
 ####  As an author, my server will know about my friends 
 1. Ensure you are signed in as admin and go to https://cmput404-wave.herokuapp.com/admin/friends/follow/
 1. We click "Follows". Any friendship will have a reciprocal row in this table
-_Example_ 
+_Example_ <br>
    * TODO _ provide restful curl get
+<br><br>
+####  As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend. 
+1. TODO
+<br><br>
+<br><br>
+####  As an author, I want to know if I have friend requests.
+1. TODO
+<br><br>
+<br><br>
+####  As an author I should be able to browse the public posts of everyone
+1. TODO
+<br><br>
+<br><br>
+####  As an author I should be able to browse the posts of others depending on my status
+1. TODO
+<br><br>
+<br><br>
+#### As a server admin, I want to be able to add nodes to share with
+1. TODO
+<br><br>
+<br><br>
+#### As a server admin, I can limit nodes connecting to me via authentication.
+1. TODO
+<br><br>
+<br><br>
+#### As a server admin, node to node connections can be authenticated with HTTP Basic Auth
+1. TODO
+<br><br>
+<br><br>
+#### As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)
+1. TODO
+<br><br>
 <br><br>
