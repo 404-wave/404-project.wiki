@@ -7,9 +7,68 @@
 1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
 1. Start typing into "What's on your mind" section
 1. Select markdown
-1. Create an inline post using this text 
+1. Create an inline post using this text and share
 ```bash
 inline-post example:
 ![alt text](https://raw.githubusercontent.com/404-wave/404-project/master/static/images/slothempty.png "Slothy")
 ```
-1. Select share to save your post
+_Example_
+   * https://cmput404-wave.herokuapp.com/posts/detail/2790fc49-5b30-46ca-9c3b-14ccec31f9cd/
+<br><br>
+#### As a server admin, images can be hosted on my server.
+1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
+1. Select upload an image tab
+1. Upload image and save
+1. A post will show which holds your image and will be shared to other servers
+_Example_
+   * https://cmput404-wave.herokuapp.com/posts/detail/19d0c2c9-efdd-48f1-80d5-f92290703ffb/
+<br><br>
+
+####  As an author, posts I create be private to me
+1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
+1. Start typing into "What's on your mind" section
+1. Select "Private" or "Only Me"
+1. Share post
+1. This post will only show to you
+_Example_
+   * Sign in as waveAdmin and go to https://cmput404-wave.herokuapp.com/posts/detail/7fd258e1-9414-4667-a84b-0683a5637052/
+   * Sign in as bob and notice the same post does not show on your stream
+<br><br>
+
+####  As an author, posts I create be private to another author
+ASSUMPTIONS - We only let the user select from people on their server and friends from other servers
+1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
+1. Start typing into "What's on your mind" section
+1. Select "Private"
+1. Select any number of users from the checkbox list of names
+1. Share post
+1. This post will only show to you and those users you have selected
+_Example_
+   * Sign in as waveAdmin and search for post called "Private to waveAmin"
+   * Sign in as bob and search for post called "Private to waveAmin". You will not find it as it is only viewable to waveAdmin
+<br><br>
+
+####  As an author, posts I create be private to friends of friends
+1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
+1. Start typing into "What's on your mind" section
+1. Select "FOAF" for privacy
+1. Share post
+1. This post will only show to you, friends and FOAF
+_Example_
+   * Sign in as waveAdmin and search for post called "FOAF post" from a user called zach1. Notice the privacy is FOAF
+   * Click on the the username of zach1(https://cmput404-wave.herokuapp.com/home/profile/cmput404-wave.herokuapp.com195389e2-fef7-404f-b40a-aa1179d16845) on the post and notice you do not follow them (so cannot be friends)
+<br><br>
+
+####  As an author, posts I create can be public
+1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
+1. Start typing into "What's on your mind" section
+1. Select "public" for privacy
+1. Share post
+1. This post will only show to you and other servers
+
+####  As an author, posts I create can be public
+1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
+1. Start typing into "What's on your mind" section
+1. Select "public" for privacy
+1. Share post
+1. This post will only show to you and other servers
