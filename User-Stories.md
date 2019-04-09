@@ -209,15 +209,15 @@ _Example_ <br>
 <br><br>
 <br><br>
 #### As a server admin, I want to be able to add nodes to share with
-1. TODO
+Please see the guide linked [here](https://github.com/404-wave/404-project/wiki/Guide-for-adding-nodes) for how to add nodes
 <br><br>
 <br><br>
 #### As a server admin, I can limit nodes connecting to me via authentication.
-1. TODO
+Authentication is required to connect to nodes. For more details, please see the guide linked [here](https://github.com/404-wave/404-project/wiki/Guide-for-adding-nodes)
 <br><br>
 <br><br>
 #### As a server admin, node to node connections can be authenticated with HTTP Basic Auth
-1. TODO
+HTTP Basic Auth is used to connect to nodes. For a guide on how to connect to a node, see [here](https://github.com/404-wave/404-project/wiki/Guide-for-adding-nodes)
 <br><br>
 <br><br>
 #### As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)
