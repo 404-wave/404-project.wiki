@@ -42,6 +42,7 @@ ASSUMPTIONS - We only let the user select from people on their server and friend
 
 
 ####  As an author, posts I create be private to friends of friends
+ASSUMPTIONS  - we assume server side responsibility for this. As in - we only send out FOAF posts to another requestor and do not expect them to filter out the actual FOAF posts
 1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
 1. Start typing into "What's on your mind" section
 1. Select "FOAF" for privacy
