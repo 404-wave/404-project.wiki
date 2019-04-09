@@ -164,7 +164,7 @@ _Example_
 1. TODO
 <br><br>
 ####  As a server admin, I want a restful interface for most operations
-1. TODO
+1. Please see the README for a complete guide to the API endpoints
 <br><br>
 ####  As an author, other authors cannot modify my data
 1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
@@ -205,7 +205,7 @@ _Example_ <br>
 <br><br>
 <br><br>
 ####  As an author I should be able to browse the posts of others depending on my status
-1. TODO
+1. The stream will display posts relative to your status (eg: you will not see a post from an author on a foreign server if the foreign author set the post to be server only).
 <br><br>
 <br><br>
 #### As a server admin, I want to be able to add nodes to share with
@@ -221,6 +221,6 @@ HTTP Basic Auth is used to connect to nodes. For a guide on how to connect to a 
 <br><br>
 <br><br>
 #### As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)
-1. TODO
+1. Clicking the image in an image post will redirect you to the data uri of the image which is publicly shareable and can be embedded.
 <br><br>
 <br><br>
