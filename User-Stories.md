@@ -30,10 +30,6 @@ _Example_
 1. Select "Private" or "Only Me"
 1. Share post
 1. This post will only show to you<br>
-_Example_
-   * Sign in as waveAdmin and go to https://cmput404-wave.herokuapp.com/posts/detail/7fd258e1-9414-4667-a84b-0683a5637052/
-   * Sign in as bob and notice the same post does not show on your stream
-<br><br>
 
 ####  As an author, posts I create be private to another author
 ASSUMPTIONS - We only let the user select from people on their server and friends from other servers
@@ -43,10 +39,7 @@ ASSUMPTIONS - We only let the user select from people on their server and friend
 1. Select any number of users from the checkbox list of names
 1. Share post
 1. This post will only show to you and those users you have selected<br>
-_Example_
-   * Sign in as waveAdmin and search for post called "Private to waveAmin"
-   * Sign in as bob and search for post called "Private to waveAmin". You will not find it as it is only viewable to waveAdmin
-<br><br>
+
 
 ####  As an author, posts I create be private to friends of friends
 1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
@@ -54,9 +47,7 @@ _Example_
 1. Select "FOAF" for privacy
 1. Share post
 1. This post will only show to you, friends and FOAF<br>
-_Example_
-   * Sign in as waveAdmin and search for post called "FOAF post" from a user called zach1. Notice the privacy is FOAF
-   * Click on the the username of zach1(https://cmput404-wave.herokuapp.com/home/profile/cmput404-wave.herokuapp.com195389e2-fef7-404f-b40a-aa1179d16845) on the post and notice you do not follow them (so cannot be friends)
+
 <br><br>
 
 ####  As an author, posts I create can be public
@@ -65,12 +56,7 @@ _Example_
 1. Select "public" for privacy
 1. Share post
 1. This post will only show to you and other servers<br>
-_Example_
-   * Sign in as any user on cmput404-wave.herokuapp.com and search for "Hello Ruby - This is a public post". This is a public post
-<br><br>
-####  As an author, posts I make can be in simple plain text
-1. See story above or first story
-<br><br>
+
 
 ####  As an author, posts I make can be in markdown
 1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
@@ -79,9 +65,6 @@ _Example_
 1. Ensure you are using markdown
 1. Share post
 1. Notice the markdown is now reflected in the post that shares on the stream<br>
-_Example_ 
-  * Sign in as any user on cmput404-wave.herokuapp.com and go to https://cmput404-wave.herokuapp.com/posts/detail/24a8c185-6de8-4205-b66b-6fd6cb00fd19/ 
-<br><br>
 
 ####  As an author, I want a consistent identity per server
 _Example_
@@ -116,7 +99,7 @@ _Example_
 <br><br>
 ####  As an author, I want to delete my own posts
 1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
-1. Search for the post in your stream called "Delete MEEEEEEE" or any other post you may have created
+1. Search for any post in the stream you created
 1. Hover over the pencil image on the lower right side and select "Delete"
 <br><br>
 ####  As an author, I want to befriend remote authors
@@ -133,7 +116,7 @@ _Example_
 1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
 1. From the top navigation banner, select "Friends"
 1. On the "Friends" page, click the "Friends" icon. 
-1. Click "####"
+1. Click any friend icon
 1. Once on their profile page, unfollow them
 <br><br>
 ####  As an author, I want to be able to use my web-browser to manage my profile
@@ -161,7 +144,7 @@ _Example_
 1. Go to the user you just created, and notice the option called "Active". Any newly registered user will not be active unless we as admin select this option
 <br><br>
 ####  As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
-1. TODO
+1. We can query the follow table for any friends of an author. If need the post for that authors friends, we can simply query the api for author posts by those listed friends. 
 <br><br>
 ####  As a server admin, I want a restful interface for most operations
 1. Please see the README for a complete guide to the API endpoints
@@ -170,38 +153,37 @@ _Example_
 1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
 1. On the stream, notice you can only see the 'pencil' icon for your posts. 
 1. Go to the user you just created, and notice the option called "Active". Any newly registered user will not be active unless we as admin select this option
-_Example_ 
-   * Sign in as waveAdmin, and try to go to a post edit page from another user https://cmput404-wave.herokuapp.com/posts/a27b37c4-bae9-4b15-9b01-e1c2f1def47e/edit
-   * You will be redirected to the detail page for that post
-<br><br>
+
 ####  As an author, other authors cannot modify my data
 1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
 1. On the stream, notice you can only see the 'pencil' icon for your posts. 
 1. Go to the user you just created, and notice the option called "Active". Any newly registered user will not be active unless we as admin select this option
-_Example_ 
-   * Sign in as waveAdmin, and try to go to a post edit page from another user https://cmput404-wave.herokuapp.com/posts/a27b37c4-bae9-4b15-9b01-e1c2f1def47e/edit
-   * You will be redirected to the detail page for that post
-<br><br>
+
 ####  As an author, I want to comment on posts that I can access
 ASSUMPTIONS - As we understood that posts should only really be shared among authenticated nodes, we require basic auth for posting comments. This means we can only post comments to authenticated servers. 
 1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
+2. Select "View More" on any post you see
+3. On the post details page you should be able to add comments to that post
 <br><br>
 ####  As an author, my server will know about my friends 
 1. Ensure you are signed in as admin and go to https://cmput404-wave.herokuapp.com/admin/friends/follow/
 1. We click "Follows". Any friendship will have a reciprocal row in this table
-_Example_ <br>
-   * TODO _ provide restful curl get
+
 <br><br>
 ####  As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend. 
-1. TODO
+1. As admin follow a local user
+1. As that local user, create a post for friends
+1. Admin will not be able to see the the post
+1. As the befriended local user, confirm the friend request
+1 As admin the friend post will now show
+
 <br><br>
 <br><br>
 ####  As an author, I want to know if I have friend requests.
-1. TODO
-<br><br>
-<br><br>
+1. Go to the friends page using the "Friend" in the navigation. I notification will show from kerry1
+
 ####  As an author I should be able to browse the public posts of everyone
-1. Click the "stream" tab to view all publicly available psots
+1. Click the "stream" tab to view all publicly available posts
 <br><br>
 <br><br>
 ####  As an author I should be able to browse the posts of others depending on my status
