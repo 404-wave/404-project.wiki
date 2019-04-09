@@ -13,8 +13,7 @@
 inline-post example:
 ![alt text](https://raw.githubusercontent.com/404-wave/404-project/master/static/images/slothempty.png "Slothy")
 ```
-_Example_
-   * https://cmput404-wave.herokuapp.com/posts/detail/2790fc49-5b30-46ca-9c3b-14ccec31f9cd/
+
 <br><br>
 #### As a server admin, images can be hosted on my server.
 1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
