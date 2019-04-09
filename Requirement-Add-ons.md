@@ -11,7 +11,7 @@
 *  example-article.json is adhered to.
    * see https://github.com/404-wave/404-project/blob/master/README.md for our api
 
-*Ajax is used:
+# *Ajax is used:
    *For local server querying to populate friends/following/followers in friends.js. See https://github.com/404-wave/404-project/blob/deployment/static/js/friends.js in function filterFriends().
    *For cross-server friend requests in friends.js. See https://github.com/404-wave/404-project/blob/deployment/static/js/friends.js in function addFromOtherNode().
    *For changing the Follow/Unfollow for Friending in friends.js. See https://github.com/404-wave/404-project/blob/deployment/static/js/friends.js in function change_follow().
