@@ -2,7 +2,7 @@
 
 GET an author profile:
 ```
-curl -H "X-UUID: 902f61fd-9513-49cf-9722-17d40230976d" https://waveAdmin:admin123@cmput404-wave.herokuapp.com/author/ca1f1376-64a8-47a0-87be-07a7058ba895/
+curl https://waveAdmin:admin123@cmput404-wave.herokuapp.com/author/ca1f1376-64a8-47a0-87be-07a7058ba895/
 ```
 
 # Posts
@@ -37,4 +37,11 @@ curl -H "X-UUID: 902f61fd-9513-49cf-9722-17d40230976d" https://waveAdmin:admin12
 GET the comments from a post, only if the post is visible to the requesting user:
 ```
 curl -H "X-UUID: 902f61fd-9513-49cf-9722-17d40230976d" https://waveAdmin:admin123@cmput404-wave.herokuapp.com/posts/ac009a47-a00d-439f-b0f5-e63f68a1d677/comments/
+```
+
+# Friends
+
+GET the friends of an author hosted on our server:
+```
+curl https://waveAdmin:admin123@cmput404-wave.herokuapp.com/author/ca1f1376-64a8-47a0-87be-07a7058ba895/friends/
 ```
