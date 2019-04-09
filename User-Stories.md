@@ -201,7 +201,7 @@ _Example_ <br>
 <br><br>
 <br><br>
 ####  As an author I should be able to browse the public posts of everyone
-1. TODO
+1. Click the "stream" tab to view all publicly available psots
 <br><br>
 <br><br>
 ####  As an author I should be able to browse the posts of others depending on my status
