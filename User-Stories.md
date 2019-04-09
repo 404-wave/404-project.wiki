@@ -105,7 +105,7 @@ _Example_
 <br><br>
 ####  As an author, I want to befriend remote authors
 1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
-1. Search for a post from waveAwesome from https://dispersal-app.herokuapp.com/
+1. Search for a post from waveAwesome from https://myblog-cool.herokuapp.com/
 1. Click the username and get redirected to the profile page for that user
 1. Select "Follow" and a friend request will be sent to that server
 <br><br>
@@ -181,7 +181,7 @@ ASSUMPTIONS - As we understood that posts should only really be shared among aut
 <br><br>
 <br><br>
 ####  As an author, I want to know if I have friend requests.
-1. Go to the friends page using the "Friend" in the navigation. I notification will show from kerry1
+1. Go to the friends page using the "Friend" in the navigation. 1 notification will show from kerry1
 
 ####  As an author I should be able to browse the public posts of everyone
 1. Click the "stream" tab to view all publicly available posts
