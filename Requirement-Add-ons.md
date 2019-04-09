@@ -4,7 +4,7 @@
    * Connected with http://dispersal-app.herokuapp.com/
    * Connected with https://myblog-cool.herokuapp.com/
    * Connected with https://cmput404-wave-alt.herokuapp.com/home/profile/cmput404-wave.herokuapp.comda986903-8f86-4fc3-ba02-69ef5e6e6e9f (another version of our site)
-* Make a video demo of your blog (desktop-recorder is ok)
+* Make a video demo of your blog (desktop-recorder is ok). (I wasn't sure if this should be promotional or just functional, so I went with 301 requirements, which were promotional)
    * https://youtu.be/7JXo1xYwdx4
 * Follow the guidelines in the example-article.json for the URLs and services
    * see https://github.com/404-wave/404-project/blob/master/README.md for our api
