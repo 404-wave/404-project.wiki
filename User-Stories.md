@@ -114,6 +114,7 @@ _Example_
 2. Attempting to navigate to the URL of a post will prompt the user to log in first.
 <br><br>
 ####  As an author, I want un-befriend local and remote authors
+ASSUMPTION  - we assume other servers are unfriending locally. To keep track of this, when ever a user goes to homepage, we query their friends servers to see if there is any change in friend status.
 1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
 1. From the top navigation banner, select "Friends"
 1. On the "Friends" page, click the "Friends" icon. 
