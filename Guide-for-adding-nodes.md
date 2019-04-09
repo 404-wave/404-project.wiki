@@ -9,7 +9,7 @@ On the node you are trying to add (https://cmput404-wave-alt.herokuapp.com):
 1.  set the HOST to be the HOSTNAME for that node. (example: https://cmput404-wave.herokuapp.com)
 1.  save
 
-On the your local node (https://cmput404-wave.herokuapp.com):
+On the local node (https://cmput404-wave.herokuapp.com):
 1.  go to the admin page
 1.  add a new row in the Node table
 1.  set the HOST to be the host you are CONNECTING TO (example: https://cmput404-wave-alt.herokuapp.com)
