@@ -86,7 +86,7 @@ _Example_
 
 ####  As an author, I want a consistent identity per server
 _Example_
-   * TODOD
+   * Authors have an associated UUID which will allow a consistent identity for
 <br><br>
 
 ####  As a server admin, I want to share or not share posts with users on other servers.
