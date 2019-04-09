@@ -127,7 +127,8 @@ _Example_
 1. Select "Follow" and a friend request will be sent to that server
 <br><br>
 ####  As an author, I want to feel safe about sharing images and posts with my friends – images should not publicly accessible without authentication.
-1. TODO
+1. Click the logout button
+2. Attempting to navigate to the URL of a post will prompt the user to log in first.
 <br><br>
 ####  As an author, I want un-befriend local and remote authors
 1. Ensure you are signed in and go to https://cmput404-wave.herokuapp.com/home/
